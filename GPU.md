@@ -5,7 +5,7 @@
 ## 拉取与预检
 
 ```sh
-git clone -b curriculum/five-projects https://github.com/Viegof/cs-thinking-lab.git
+git clone -b main https://github.com/Viegof/cs-thinking-lab.git
 cd cs-thinking-lab
 python3 check.py
 nvidia-smi
