@@ -1,9 +1,26 @@
 # CS Thinking Lab
 
-五个中文项目，从经典算法到现代 AI。题面、空白接口和公开测试均在 [课程分支](https://github.com/Viegof/cs-thinking-lab/tree/curriculum/five-projects)。从 [Project 1](https://github.com/Viegof/cs-thinking-lab/blob/curriculum/five-projects/p1/README.md) 开始。
+五份中文计算机科学实验。每一份都从一个可以手算的问题出发，改变一项约束，再把学到的思想迁移到另一个领域。
+
+| 实验 | 先回答的问题 | 迁移任务 |
+|---|---|---|
+| [01 · 路径与对齐](p1/README.md) | 怎样判断两段不同的历史可以合并？ | 可微序列对齐 |
+| [02 · 有限搜索](p2/README.md) | 多看一步值得花多少预算？ | 表达式生成 |
+| [03 · 计算图](p3/README.md) | 一个结果被使用两次，应该怎么记账？ | 自动微分与重计算 |
+| [04 · 流式计算](p4/README.md) | 读完一块数据，最少要记住什么？ | 分块注意力 |
+| [05 · 随机近似](p5/README.md) | 内存减半，哪种误差会先变大？ | 数据流与向量检索 |
+
+## 从这里开始
+
+用 Python 3.10+ 在仓库根目录运行。基础题只用标准库，CPU 即可。Linux 上可将 python 换成 python3。
 
 ```sh
-git clone -b curriculum/five-projects https://github.com/Viegof/cs-thinking-lab.git
-cd cs-thinking-lab
-python3 check.py
+python check.py
+python check.py 1
 ```
+
+第一条命令只检查结构和接口。第二条运行第 1 份作业的公开样例，初始状态会报告 TODO 并返回非零状态。可换成 2–5。公开样例只检查基本行为，报告和自拟反例也是作业的一部分。
+
+先看 [第一题](p1/README.md)，再打开对应的 starter.py。每次只读当前关卡。把 [实验记录](REPORT.md) 复制到 private/ 保存自己的预测和结果。该目录不会随 Git 同步，跨机器保存个人答案请使用自己的私有仓库。公开贡献请保留无解答版本，欢迎补充题面歧义、测试和反例。
+
+课程与论文仅供延伸阅读，权利归原作者。仓库原创材料按 [MIT 许可](LICENSE) 开放。
