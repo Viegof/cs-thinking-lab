@@ -95,14 +95,21 @@ def main():
         print(json.dumps(measure(lambda: a @ a)))
         return
     fn = load(args.project)
+    failures = 0
     for i, (inputs, expected) in enumerate(examples(torch, args.project), 1):
         try:
             actual = fn(*inputs)
+            torch.testing.assert_close(actual, expected, rtol=1e-5, atol=1e-6)
         except NotImplementedError:
-            raise SystemExit(f"TODO p{args.project} {fn.__name__}")
-        torch.testing.assert_close(actual, expected, rtol=1e-5, atol=1e-6)
-        print(f"PASS p{args.project} GPU example {i}")
+            print(f"TODO p{args.project} GPU example {i} {fn.__name__}")
+            failures += 1
+        except Exception as error:
+            print(f"FAIL p{args.project} GPU example {i}: {type(error).__name__}: {error}")
+            failures += 1
+        else:
+            print(f"PASS p{args.project} GPU example {i}")
+    return int(failures > 0)
 
 
 if __name__ == "__main__":
-    main()
+    raise SystemExit(main())
