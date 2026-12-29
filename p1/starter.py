@@ -23,3 +23,7 @@ def soft_dtw(cost, gamma):
 
 def gradient(cost, gamma):
     raise NotImplementedError
+
+
+def align_gpu(cost, gamma):
+    raise NotImplementedError
