@@ -1,3 +1,17 @@
+# CS Thinking Lab · 公开参考分支
+
+这里包含完整答案、测试与实测记录。独立学习请使用 [main](https://github.com/Viegof/cs-thinking-lab/tree/main)。先读[复现和助教指南](FACULTY.md)。
+
+|项目|参考报告|原始 GPU 记录|
+|---|---|---|
+|P1|[推导、反例与分析](p1/SOLUTION.md)|[逐次测量](results/p1_gpu.json)|
+|P2|[推导、反例与分析](p2/SOLUTION.md)|[逐次测量](results/p2_gpu.json)|
+|P3|[推导、反例与分析](p3/SOLUTION.md)|[逐次测量](results/p3_gpu.json)|
+|P4|[推导、反例与分析](p4/SOLUTION.md)|[逐次测量](results/p4_gpu.json)|
+|P5|[推导、反例与分析](p5/SOLUTION.md)|[逐次测量](results/p5_gpu.json)|
+
+## 原课程说明（以下空白版说明仅适用于 main）
+
 # CS Thinking Lab
 
 五份中文计算机科学实验。每一份都从一个可以手算的问题出发，改变一项约束，再把学到的思想迁移到另一个领域。
